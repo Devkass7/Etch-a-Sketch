@@ -1,17 +1,71 @@
 body{
     margin: 0;
-    background-color: slategray;
+    /* background-color: slategray; */
 }
 
 #container div{
-    width: 50px;
-    height: 50px;
-    background-color: #fff;
-    border: 2px solid black;
+    width: 55px;
+    height: 55px;
+    background-color:slategrey;
     display: flex;
+    color: rgb(249, 240, 240);
+    background-color: rgb(100, 47, 4);
+    border-left: 2px solid rgb(251, 247, 247);
+    border-bottom: 2px solid rgb(255, 251, 251);
+
+
+
+}
+
+#container div:hover{
+    border-color: rgb(216, 255, 192);
+    color: greenyellow;
+    background-color: blue;
 }
 
 #container{
     display: flex;
+    flex-wrap: wrap;
+    width: 960px;
+    justify-content: center;
+    align-items: center;
+     
+     /* width: 50px;
+    height: 50px; */
+   
+}
+
+#user{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+    margin-bottom: 20px;
     gap: 10px;
+}
+
+button{
+    padding: 5px 10px;
+     padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: rgba(184, 226, 116, 0.389);
+
+
+   
+}
+
+ button:hover{
+        color: white;
+        background-color: violet;
+    }
+
+input{
+    
+    padding: 5px;
+    border: 1px solid ;
+    border-radius: 5px;
+    width: 180px;
+    color: rgb(232, 18, 15);
+
 }

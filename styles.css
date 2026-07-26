@@ -50,6 +50,7 @@ button{
     border: none;
     border-radius: 5px;
     background-color: rgba(184, 226, 116, 0.389);
+    cursor: pointer;
 
 
    

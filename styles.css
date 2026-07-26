@@ -1,6 +1,6 @@
 body{
     margin: 0;
-    /* background-color: slategray; */
+    background-color: slategray; 
 }
 
 #container div{
@@ -12,6 +12,8 @@ body{
     background-color: rgb(100, 47, 4);
     border-left: 2px solid rgb(251, 247, 247);
     border-bottom: 2px solid rgb(255, 251, 251);
+    justify-content: center;
+    align-items: center;
 
 
 

@@ -4,8 +4,8 @@ body{
 }
 
 #container div{
-    width: 55px;
-    height: 55px;
+    width: 600px;
+    height: 600px;
     background-color:slategrey;
     display: flex;
     color: rgb(249, 240, 240);
